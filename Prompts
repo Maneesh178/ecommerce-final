@@ -1,0 +1,28 @@
+"Create a n E-commerce Website that enables users to explore,products,view products,details,and manage a shopping cart the site should have a clean and responsive UI , a lightweight backeend to handle data operations and basic state management for cart functionality"
+tech stack to be used:
+frontend : react.js,react router for navigation
+backend: ode.js withh express.js
+database: mongoDB atlas
+the ddescription is the problem statement
+first: analyze the problem statement
+second : suggest some some upgrades thah can be implemented
+third :pick the best one
+fourth:make sure to use the statements and also verify after the completion fo project whether all the poins in the problem statements are included or not
+fifth:enhance the UI so that it is ready for production
+sixth:proide a downloadble ZIP with all the contents and a proper working web application  also add:
+1.user can select a language based on his preference
+2.all the contents in the web application should be changed into the selected language
+3.language selector optin should be displayed at the first
+4.after selecting even the login / register page should alos be translated
+integrate all these pointsthe workflow should be as follows:
+1.Language selector
+2.login / register with name,email and passowrd
+3.browse products
+4.below products buy now or add to cart buttons should be present
+5.if add to cart if clicked then product should be added to cart
+6.if buy now is clicked then user can buy the product instantly
+7.a cart option should be present which when clicked should show all the items added to cart
+8.a in built pop msg withi the application after succeful registartion,login,add to cart,item succcesfully purchased
+9.a profile pic beside cart which when clicked shows the details of user,recently purchased items,log out button
+integrate all these and make sure th application is ready for production
+give the downloadable ZIP file along with run commands
